@@ -377,8 +377,8 @@
 						"exec": [
 							"    var jsonData = pm.response.json();\r",
 							"\r",
-							"pm.test(\"Status code is 200\", function () {\r",
-							"    pm.response.to.have.status(200);\r",
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
 							"});\r",
 							"\r",
 							"pm.test(\"El id obtenido es igual al esperado\", function () {\r",
@@ -415,8 +415,8 @@
 					"listen": "test",
 					"script": {
 						"exec": [
-							"pm.test(\"Se obtiene un codigo 200\", function () {\r",
-							"    pm.response.to.have.status(200);\r",
+							"pm.test(\"Se obtiene un codigo 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
 							"});\r",
 							"\r",
 							"pm.test(\"Validar el titulo del producto agregado\", function () {\r",
@@ -451,8 +451,8 @@
 					"listen": "test",
 					"script": {
 						"exec": [
-							"pm.test(\"Status code is 200\", function () {\r",
-							"    pm.response.to.have.status(200);\r",
+							"pm.test(\"Status code is 201\", function () {\r",
+							"    pm.response.to.have.status(201);\r",
 							"});"
 						],
 						"type": "text/javascript"
